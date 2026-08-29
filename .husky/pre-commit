@@ -1,0 +1,13 @@
+#!/bin/sh
+
+# Run our custom security check script
+./run-security-check.sh
+
+# If the security check fails, prevent the commit
+if [ $? -ne 0 ]; then
+  echo "❌ Security check failed! Commit aborted."
+  exit 1
+fi
+
+# Continue with the commit if no issues found
+exit 0

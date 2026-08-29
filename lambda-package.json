@@ -1,0 +1,12 @@
+{
+  "name": "bingbot-webhook-lambda",
+  "version": "1.0.0",
+  "description": "AWS Lambda function for BINGBOT webhook processing",
+  "main": "aws-lambda-webhook.js",
+  "dependencies": {
+    "@aws-sdk/client-sqs": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

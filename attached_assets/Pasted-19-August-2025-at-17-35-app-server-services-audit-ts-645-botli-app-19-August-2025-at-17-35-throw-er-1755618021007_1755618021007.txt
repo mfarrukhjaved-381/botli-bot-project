@@ -1,0 +1,182 @@
+19 August 2025 at 17:35
+/app/server/services/audit.ts:645
+botli-app
+19 August 2025 at 17:35
+throw error;
+botli-app
+19 August 2025 at 17:35
+^
+botli-app
+19 August 2025 at 17:35
+Error: JWT secret not available - production security requirement not met
+botli-app
+19 August 2025 at 17:35
+at getJWTSecretSync (/app/server/services/secure-jwt-config.ts:125:9)
+botli-app
+19 August 2025 at 17:35
+at createJWT (/app/server/auth.ts:55:22)
+botli-app
+19 August 2025 at 17:35
+at <anonymous> (/app/server/auth.ts:668:35)
+botli-app
+19 August 2025 at 17:35
+at /app/node_modules/connect-pg-simple/index.js:394:24
+botli-app
+19 August 2025 at 17:35
+at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+botli-app
+19 August 2025 at 17:35
+Node.js v22.18.0
+botli-app
+19 August 2025 at 17:35
+[AUDIT] CRITICAL - SYSTEM - UNCAUGHT_EXCEPTION - FAILURE
+botli-app
+19 August 2025 at 17:35
+🚨 Uncaught Exception: Error: JWT secret not available - production security requirement not met
+botli-app
+19 August 2025 at 17:35
+at getJWTSecretSync (/app/server/services/secure-jwt-config.ts:125:9)
+botli-app
+19 August 2025 at 17:35
+at createJWT (/app/server/auth.ts:55:22)
+botli-app
+19 August 2025 at 17:35
+at <anonymous> (/app/server/auth.ts:668:35)
+botli-app
+19 August 2025 at 17:35
+at /app/node_modules/connect-pg-simple/index.js:394:24
+botli-app
+19 August 2025 at 17:35
+at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+botli-app
+19 August 2025 at 17:35
+Stack trace: Error: JWT secret not available - production security requirement not met
+botli-app
+19 August 2025 at 17:35
+at getJWTSecretSync (/app/server/services/secure-jwt-config.ts:125:9)
+botli-app
+19 August 2025 at 17:35
+at createJWT (/app/server/auth.ts:55:22)
+botli-app
+19 August 2025 at 17:35
+at <anonymous> (/app/server/auth.ts:668:35)
+botli-app
+19 August 2025 at 17:35
+at /app/node_modules/connect-pg-simple/index.js:394:24
+botli-app
+19 August 2025 at 17:35
+at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+botli-app
+19 August 2025 at 17:35
+AWS deployment mode: Continuing execution despite uncaught exception
+botli-app
+19 August 2025 at 17:35
+Setting session timeout: 4 hours (admin)
+botli-app
+19 August 2025 at 17:35
+Debug - Login request: {
+botli-app
+19 August 2025 at 17:35
+body: {
+botli-app
+19 August 2025 at 17:35
+email: 'justin@bingbot.io',
+botli-app
+19 August 2025 at 17:35
+password: 'admin123',
+botli-app
+19 August 2025 at 17:35
+rememberMe: false
+botli-app
+19 August 2025 at 17:35
+},
+botli-app
+19 August 2025 at 17:35
+cookies: 'AWSALBAPP-0=AAAAAAAAAADnMbe02jmmoUT3BSHwFh/zucA14nmN7I1JyGWPzKGEBEvy0uhbSuOGVTGn9s/NVLxvSBDS9FPw7NW6gPq7jX9VAfE3vWXJYzjZCnOrM2Crvkbvwd7Z2vJ9kbanGG43VziChjY=; AWSALBAPP-1=_remove_; AWSALBAPP-2=_remove_; AWSALBAPP-3=_remove_; botli.sid=s%3AhmUp6Zxja8h7110pg7qlJmSnVaXDCafJ.J705thzMPo82iidfTgt9552VOe9jFtkZQ8RzB8zaDD0; auth_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoianVzdGluQGJpbmdib3QuaW8iLCJpYXQiOjE3NTU2MDg4MjQsImV4cCI6MTc1NTYyMzIyNH0.wQU6YwYcLh_fUg_uZ9T60ziDSo69UuOhGEJctAfolPs; AWSALB=rUtglFbuoy7B2AWq1nOPuPnnX0XqAskmp6wWZbzaknc/7s+FXJYvE6FSej1lCWe4UQBbGhH4LOkKKvX1rWSNMscRAnTxfNyWvpU65rLwE34ZkRdgEXFJH/QkbUo3; AWSALBCORS=rUtglFbuoy7B2AWq1nOPuPnnX0XqAskmp6wWZbzaknc/7s+FXJYvE6FSej1lCWe4UQBbGhH4LOkKKvX1rWSNMscRAnTxfNyWvpU65rLwE34ZkRdgEXFJH/QkbUo3',
+botli-app
+19 August 2025 at 17:35
+session: Session {
+botli-app
+19 August 2025 at 17:35
+cookie: {
+botli-app
+19 August 2025 at 17:35
+path: '/',
+botli-app
+19 August 2025 at 17:35
+_expires: 2025-08-20T13:07:04.129Z,
+botli-app
+19 August 2025 at 17:35
+originalMaxAge: 86400000,
+botli-app
+19 August 2025 at 17:35
+httpOnly: false,
+botli-app
+19 August 2025 at 17:35
+secure: false,
+botli-app
+19 August 2025 at 17:35
+sameSite: 'lax'
+botli-app
+19 August 2025 at 17:35
+},
+botli-app
+19 August 2025 at 17:35
+passport: { user: 1 },
+botli-app
+19 August 2025 at 17:35
+csrfToken: 'csrf_meik61m2_e6evwt42ycq_6vu8gf887yx'
+botli-app
+19 August 2025 at 17:35
+}
+botli-app
+19 August 2025 at 17:35
+}
+botli-app
+19 August 2025 at 17:35
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 17:35
+3:35:34 PM [express] GET /api/csrf-token 200 in 5ms :: {"csrfToken":"csrf_meik61m2_e6evwt42ycq_6vu8g…
+botli-app
+19 August 2025 at 17:35
+CSRF token request received, session exists: true
+botli-app
+19 August 2025 at 17:35
+Session ID: hmUp6Zxja8h7110pg7qlJmSnVaXDCafJ
+botli-app
+19 August 2025 at 17:35
+Request headers: {
+botli-app
+19 August 2025 at 17:35
+'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Safari/605.1.15',
+botli-app
+19 August 2025 at 17:35
+origin: undefined
+botli-app
+19 August 2025 at 17:35
+}
+botli-app
+19 August 2025 at 17:35
+Session before token generation: {
+botli-app
+19 August 2025 at 17:35
+hasSession: true,
+botli-app
+19 August 2025 at 17:35
+sessionId: 'hmUp6Zxja8h7110pg7qlJmSnVaXDCafJ',
+botli-app
+19 August 2025 at 17:35
+existingToken: true
+botli-app
+19 August 2025 at 17:35
+}
+botli-app
+19 August 2025 at 17:35
+Using existing CSRF token
+botli-app
+19 August 2025 at 17:35
+CSRF token endpoint successful
+botli-app
+19 August 2025 at 17:35
+Debug - CSRF token generation skipped - no session or csrfToken method

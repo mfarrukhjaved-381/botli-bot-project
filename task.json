@@ -1,0 +1,131 @@
+{
+    "taskDefinition": {
+        "taskDefinitionArn": "arn:aws:ecs:us-east-2:226727481316:task-definition/BotliStackBotliServiceTaskDef6DB05D28:16",
+        "containerDefinitions": [
+            {
+                "name": "botli-app",
+                "image": "226727481316.dkr.ecr.us-east-2.amazonaws.com/botli",
+                "cpu": 0,
+                "links": [],
+                "portMappings": [
+                    {
+                        "containerPort": 3000,
+                        "hostPort": 3000,
+                        "protocol": "tcp"
+                    }
+                ],
+                "essential": true,
+                "entryPoint": [],
+                "command": [],
+                "environment": [
+                    {
+                        "name": "NODE_ENV",
+                        "value": "developement"
+                    },
+                    {
+                        "name": "AWS_REGION",
+                        "value": "us-east-2"
+                    },
+                    {
+                        "name": "AWS_SQS_QUEUE_URL",
+                        "value": "https://sqs.us-east-2.amazonaws.com/226727481316/BingBotsqsQue"
+                    }
+                ],
+                "environmentFiles": [],
+                "mountPoints": [],
+                "volumesFrom": [],
+                "secrets": [
+                    {
+                        "name": "STRIPE_SECRET_KEY",
+                        "valueFrom": "arn:aws:secretsmanager:us-east-2:226727481316:secret:bingbot/stripe-credentials:STRIPE_SECRET_KEY::"
+                    },
+                    {
+                        "name": "VITE_STRIPE_PUBLIC_KEY",
+                        "valueFrom": "arn:aws:secretsmanager:us-east-2:226727481316:secret:bingbot/stripe-credentials:VITE_STRIPE_PUBLIC_KEY::"
+                    },
+                    {
+                        "name": "DATABASE_URL",
+                        "valueFrom": "arn:aws:secretsmanager:us-east-2:226727481316:secret:bingbot-production-config-fhYqHk:DATABASE_URL::"
+                    },
+                    {
+                        "name": "COINBASE_API_KEY",
+                        "valueFrom": "arn:aws:secretsmanager:us-east-2:226727481316:secret:bingbot/coinbase-credentials:COINBASE_API_KEY::"
+                    },
+                    {
+                        "name": "COINBASE_API_SECRET",
+                        "valueFrom": "arn:aws:secretsmanager:us-east-2:226727481316:secret:bingbot/coinbase-credentials:COINBASE_API_SECRET::"
+                    }
+                ],
+                "dnsServers": [],
+                "dnsSearchDomains": [],
+                "extraHosts": [],
+                "dockerSecurityOptions": [],
+                "dockerLabels": {},
+                "ulimits": [],
+                "logConfiguration": {
+                    "logDriver": "awslogs",
+                    "options": {
+                        "awslogs-group": "BotliStack-BotliServiceTaskDefbotliappLogGroup47BBE5A0-Hdki0ZGFPvZc",
+                        "awslogs-region": "us-east-2",
+                        "awslogs-stream-prefix": "botli"
+                    },
+                    "secretOptions": []
+                },
+                "systemControls": [],
+                "credentialSpecs": []
+            }
+        ],
+        "family": "BotliStackBotliServiceTaskDef6DB05D28",
+        "taskRoleArn": "arn:aws:iam::226727481316:role/BotliStack-BotliServiceTaskDefTaskRole956C6470-xQDWBB1H5k4U",
+        "executionRoleArn": "arn:aws:iam::226727481316:role/BotliStack-BotliServiceTaskDefExecutionRoleBEDAC7D2-6K0qGjWTcfv3",
+        "networkMode": "awsvpc",
+        "revision": 16,
+        "volumes": [],
+        "status": "ACTIVE",
+        "requiresAttributes": [
+            {
+                "name": "com.amazonaws.ecs.capability.logging-driver.awslogs"
+            },
+            {
+                "name": "ecs.capability.execution-role-awslogs"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.ecr-auth"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.docker-remote-api.1.19"
+            },
+            {
+                "name": "ecs.capability.secrets.asm.environment-variables"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.docker-remote-api.1.17"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.task-iam-role"
+            },
+            {
+                "name": "ecs.capability.execution-role-ecr-pull"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.docker-remote-api.1.18"
+            },
+            {
+                "name": "ecs.capability.task-eni"
+            }
+        ],
+        "placementConstraints": [],
+        "compatibilities": [
+            "EC2",
+            "FARGATE"
+        ],
+        "requiresCompatibilities": [
+            "FARGATE"
+        ],
+        "cpu": "512",
+        "memory": "1024",
+        "registeredAt": "2025-08-07T11:10:24.815000+02:00",
+        "registeredBy": "arn:aws:sts::226727481316:assumed-role/cdk-hnb659fds-cfn-exec-role-226727481316-us-east-2/AWSCloudFormation"
+    },
+    "tags": []
+}

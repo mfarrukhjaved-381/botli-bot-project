@@ -1,0 +1,44 @@
+{
+  "name": "bingbot-production",
+  "description": "BINGBOT - Advanced cryptocurrency trading platform with real-time signal processing",
+  "version": "1.0.0",
+  "environment": "production",
+  "build": {
+    "command": "npm run build",
+    "output": "dist",
+    "env": {
+      "NODE_ENV": "production"
+    }
+  },
+  "run": {
+    "command": "npm run start:prod"
+  },
+  "scaling": {
+    "autoscale": true,
+    "min": 1,
+    "max": 3,
+    "resources": {
+      "cpu": "1x",
+      "memory": "1GB"
+    }
+  },
+  "networking": {
+    "port": 3000,
+    "domains": ["bingbot.io"]
+  },
+  "health": {
+    "path": "/health",
+    "interval": 30,
+    "timeout": 10,
+    "unhealthyThreshold": 3
+  },
+  "monitoring": {
+    "logs": true,
+    "metrics": true,
+    "alerts": {
+      "cpu": 80,
+      "memory": 85,
+      "responseTime": 2000
+    }
+  }
+}

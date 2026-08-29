@@ -1,0 +1,1 @@
+openssl s_client -connect $HOST:443 -servername $HOST -showcerts </dev/null | openssl verify -CAfile /etc/ssl/cert.pem

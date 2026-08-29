@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Set Terms Agreement</title>
+</head>
+<body>
+    <h1>Setting Terms Agreement...</h1>
+    <p id="status">Processing...</p>
+    
+    <script>
+        // Set the general terms agreement flag
+        const generalAgreementKey = 'botli_terms_v1.0_agreed';
+        localStorage.setItem(generalAgreementKey, 'agreed');
+        
+        // Also set user-specific flag for good measure
+        const userAgreementKey = 'botli_terms_v1.0_user_1';
+        localStorage.setItem(userAgreementKey, 'agreed');
+        
+        document.getElementById('status').innerHTML = 'Terms agreement flags set! You can close this page and refresh your Botli dashboard.';
+        
+        console.log('Set localStorage flags:');
+        console.log(generalAgreementKey + ' = ' + localStorage.getItem(generalAgreementKey));
+        console.log(userAgreementKey + ' = ' + localStorage.getItem(userAgreementKey));
+    </script>
+</body>
+</html>

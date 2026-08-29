@@ -1,0 +1,35 @@
+{
+  "name": "bingbot-production",
+  "environment": "production",
+  "build": {
+    "command": "npm run build:prod",
+    "output": "dist"
+  },
+  "start": {
+    "command": "npm run start:prod"
+  },
+  "env": {
+    "NODE_ENV": "production",
+    "DATABASE_URL": "${PRODUCTION_DATABASE_URL}",
+    "AWS_REGION": "${AWS_REGION}",
+    "AWS_ACCESS_KEY_ID": "${AWS_ACCESS_KEY_ID}",
+    "AWS_SECRET_ACCESS_KEY": "${AWS_SECRET_ACCESS_KEY}",
+    "AWS_SQS_QUEUE_URL": "${AWS_SQS_QUEUE_URL}",
+    "EMAIL_USER": "${EMAIL_USER}",
+    "EMAIL_PASS": "${EMAIL_PASS}"
+  },
+  "scaling": {
+    "min": 1,
+    "max": 3,
+    "cpu": "1x",
+    "memory": "1GB"
+  },
+  "healthCheck": {
+    "path": "/health",
+    "interval": 30,
+    "timeout": 10
+  },
+  "domains": [
+    "bingbot.app"
+  ]
+}

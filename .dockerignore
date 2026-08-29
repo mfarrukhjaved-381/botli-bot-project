@@ -1,0 +1,70 @@
+# Development files
+node_modules
+npm-debug.log*
+.npm
+
+# Build artifacts
+dist
+.vite
+.cache
+
+# Development and testing
+.env.local
+.env.development
+.env.test
+*.log
+
+# Version control
+.git
+.gitignore
+
+# Documentation and non-essential files
+*.md
+!README.md
+docs/
+examples/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+
+# Replit specific
+.replit
+.replitignore
+.login-cookies
+.cookies
+.test-cookies
+dump.rdb
+
+# Attached assets and screenshots
+attached_assets/
+Screenshot*.png
+screenshot-*.png
+image_*.png
+targeted_element_*.png
+
+# AWS and deployment scripts (not needed in container)
+deploy*.sh
+deploy*.js
+lambda-*.json
+*.sql
+audit-*.json
+manual-*.md
+*-fix.html
+*-test.html
+*-verification-*.md

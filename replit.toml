@@ -1,0 +1,7 @@
+[deployment]
+deploymentTarget = "gce"
+build = ["npm", "run", "build"]
+run = ["npm", "run", "start"]
+
+[env]
+NODE_ENV = "production"

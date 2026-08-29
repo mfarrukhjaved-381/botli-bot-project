@@ -1,0 +1,1 @@
+UPDATE bots SET webhook_key = 'wh_' || encode(gen_random_bytes(16), 'hex') WHERE webhook_key IS NULL OR webhook_key = '' OR webhook_key = 'undefined';\nSELECT COUNT(*) as total_bots, COUNT(webhook_key) as bots_with_webhooks FROM bots;

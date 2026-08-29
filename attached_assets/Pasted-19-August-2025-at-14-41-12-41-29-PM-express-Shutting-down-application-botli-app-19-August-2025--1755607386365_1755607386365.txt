@@ -1,0 +1,221 @@
+19 August 2025 at 14:41
+12:41:29 PM [express] Shutting down application...
+botli-app
+19 August 2025 at 14:39
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:39
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:39
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:38
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:38
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:38
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:38
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:38
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:38
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:37
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:37
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:37
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:37
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:37
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:37
+Browserslist: browsers data (caniuse-lite) is 10 months old. Please run:
+botli-app
+19 August 2025 at 14:37
+npx update-browserslist-db@latest
+botli-app
+19 August 2025 at 14:37
+Why you should do it regularly: https://github.com/browserslist/update-db#readme
+botli-app
+19 August 2025 at 14:37
+Debug - CSRF token generation skipped - no session or csrfToken method
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] Compression enabled for production
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] Using database for persistent storage
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] Bot parameters and trading signals will be stored in the database
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [exchange] Exchange service patched to use custom Coinbase implementation
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] 🔧 Applied Coinbase API patch to Exchange Service
+botli-app
+19 August 2025 at 14:36
+📊 Exchange data already exists, skipping seed
+botli-app
+19 August 2025 at 14:36
+🚀 Starting multi-exchange trading manager...
+botli-app
+19 August 2025 at 14:36
+✅ Multi-exchange system initialized successfully
+botli-app
+19 August 2025 at 14:36
+🔗 System ready for TradingView webhook signals
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] 🚀 Multi-exchange trading system initialized
+botli-app
+19 August 2025 at 14:36
+🔄 Initializing multi-exchange trading system...
+botli-app
+19 August 2025 at 14:36
+Starting California billing notice scheduler...
+botli-app
+19 August 2025 at 14:36
+Next California billing notice check scheduled in 263 minutes
+botli-app
+19 August 2025 at 14:36
+Starting California billing notice scheduler...
+botli-app
+19 August 2025 at 14:36
+Next California billing notice check scheduled in 263 minutes
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] California billing notice scheduler initialized
+botli-app
+19 August 2025 at 14:36
+No expired memberships found.
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] Membership expiry check cron jobs initialized
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] Keep-alive mechanism started for deployment (5-minute intervals)
+botli-app
+19 August 2025 at 14:36
+Running membership expiry check at 2025-08-19T12:36:52.526Z
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] serving on port 3000
+botli-app
+19 August 2025 at 14:36
+✅ Vulnerability scan completed: scan-1755607012327 - Found 2 issues
+botli-app
+19 August 2025 at 14:36
+[VULN-AUDIT] 2025-08-19T12:36:52.390Z: {"action":"vulnerability_scan_completed","severity":"info","category":"SECURITY_MONITORING","description":"Comprehensive vulnerability scan completed","metadata":{"scanId":"scan-1755607012327","vulnerabilitiesFound":2,"criticalIssues":0,"highIssues":0}}
+botli-app
+19 August 2025 at 14:36
+Using Vite development mode for React app serving
+botli-app
+19 August 2025 at 14:36
+[VULN-AUDIT] 2025-08-19T12:36:52.328Z: {"action":"vulnerability_scanner_started","severity":"info","category":"SECURITY_MONITORING","description":"Automated vulnerability scanning started with 60-minute intervals","metadata":{"intervalMinutes":60}}
+botli-app
+19 August 2025 at 14:36
+🔍 Starting comprehensive vulnerability scan: scan-1755607012327
+botli-app
+19 August 2025 at 14:36
+Multi-exchange routes temporarily disabled - will be re-enabled after fixing compilation issues
+botli-app
+19 August 2025 at 14:36
+Registering broadcast routes with WebSocket server
+botli-app
+19 August 2025 at 14:36
+🔗 Direct webhook processing active - simplified configuration from Aug 10
+botli-app
+19 August 2025 at 14:36
+🚀 Marketplace cache ready: 7ms - 0 bots (2 bytes)
+botli-app
+19 August 2025 at 14:36
+🔥 Warming marketplace cache...
+botli-app
+19 August 2025 at 14:36
+Using deployment-compatible session configuration
+botli-app
+19 August 2025 at 14:36
+Session cookie name: botli.sid
+botli-app
+19 August 2025 at 14:36
+Session settings - secure: true sameSite: none maxAge: 86400000
+botli-app
+19 August 2025 at 14:36
+Audit logging initialized. Logs will be written to: /app/security-audit.log
+botli-app
+19 August 2025 at 14:36
+✅ Database schema validation successful
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] Database schema verification completed
+botli-app
+19 August 2025 at 14:36
+Verifying database schema compatibility...
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] JWT security configuration initialized
+botli-app
+19 August 2025 at 14:36
+12:36:52 PM [express] Database initialization completed
+botli-app
+19 August 2025 at 14:36
+[SECURE-JWT] Using JWT secret from AWS Secrets Manager
+botli-app
+19 August 2025 at 14:36
+[SECURE-JWT] JWT secret cache initialized successfully
+botli-app
+19 August 2025 at 14:36
+=== Bot Information ===
+botli-app
+19 August 2025 at 14:36
+Total bots in database: 0
+botli-app
+19 August 2025 at 14:36
+======================
+botli-app
+19 August 2025 at 14:36
+Main admin user already exists, updating properties (without changing password)
+botli-app
+19 August 2025 at 14:36
+PostgreSQL database connection established successfully
+botli-app
+19 August 2025 at 14:36
+🔧 Applying consolidated middleware architecture...
+botli-app
+19 August 2025 at 14:36
+✅ Consolidated middleware architecture applied
+botli-app
+19 August 2025 at 14:36
+AWS SQS configured with region: us-east-2, endpoint: https://sqs.us-east-2.amazonaws.com
+botli-app
+19 August 2025 at 14:36
+Using database for persistent storage
+botli-app
+19 August 2025 at 14:36
+Initializing DatabaseStorage...
+botli-app
+19 August 2025 at 14:36
+Checking connection to PostgreSQL DB
+botli-app
+19 August 2025 at 14:36
+Connecting to database: PostgreSQL (Docker: true)
+botli-app
+19 August 2025 at 14:36
+Initializing database connection...

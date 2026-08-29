@@ -1,0 +1,18 @@
+# Exclude cache directories and broken symlinks that can cause deployment issues
+.cache/
+.config/pulse/
+node_modules/.cache/
+*.log
+nohup.out
+dump.rdb
+security-audit.log
+
+# Exclude temporary files and directories
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Exclude development files
+*.js.map
+*.ts.map

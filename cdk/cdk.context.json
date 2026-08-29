@@ -1,0 +1,43 @@
+{
+  "acknowledged-issue-numbers": [
+    34892,
+    31106
+  ],
+  "availability-zones:account=226727481316:region=us-east-2": [
+    "us-east-2a",
+    "us-east-2b",
+    "us-east-2c"
+  ],
+  "vpc-provider:account=226727481316:filter.isDefault=true:region=us-east-2:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-053ed084dacd1ebe0",
+    "vpcCidrBlock": "172.31.0.0/16",
+    "ownerAccountId": "226727481316",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": [
+          {
+            "subnetId": "subnet-0ce6c88f5e1c570be",
+            "cidr": "172.31.0.0/20",
+            "availabilityZone": "us-east-2a",
+            "routeTableId": "rtb-06b35c2ab158b09a8"
+          },
+          {
+            "subnetId": "subnet-09d93f6e30032a550",
+            "cidr": "172.31.16.0/20",
+            "availabilityZone": "us-east-2b",
+            "routeTableId": "rtb-06b35c2ab158b09a8"
+          },
+          {
+            "subnetId": "subnet-0120a8fa382f9f6de",
+            "cidr": "172.31.32.0/20",
+            "availabilityZone": "us-east-2c",
+            "routeTableId": "rtb-06b35c2ab158b09a8"
+          }
+        ]
+      }
+    ]
+  }
+}
